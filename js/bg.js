@@ -7,11 +7,11 @@
   let b = [], t = 0;
 
   const colors = [
-    'rgba(245,240,232,',  // warm cream
-    'rgba(237,229,216,',  // warmer beige
-    'rgba(240,235,225,',  // soft warm
-    'rgba(230,222,212,',  // muted warm
-    'rgba(248,243,237,'   // light cream
+    'rgba(245,240,232,',
+    'rgba(237,229,216,',
+    'rgba(240,235,225,',
+    'rgba(230,222,212,',
+    'rgba(248,243,237,'
   ];
 
   function resize(){
@@ -62,4 +62,24 @@
   window.addEventListener('resize', resize);
   init();
   draw();
+
+  // Paper noise overlay
+  const nd = document.createElement('div');
+  nd.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:0.3';
+  const nc = document.createElement('canvas');
+  nc.width = 128;
+  nc.height = 128;
+  const nx = nc.getContext('2d');
+  const img = nx.createImageData(128, 128);
+  for (let i = 0; i < img.data.length; i += 4) {
+    const v = 210 + Math.random() * 45;
+    img.data[i] = v;
+    img.data[i+1] = v - 2;
+    img.data[i+2] = v - 5;
+    img.data[i+3] = 18;
+  }
+  nx.putImageData(img, 0, 0);
+  nd.style.backgroundImage = 'url(' + nc.toDataURL() + ')';
+  nd.style.backgroundRepeat = 'repeat';
+  document.body.appendChild(nd);
 })();

@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nexora Studio — Web Design &amp; Development</title>
+  <title>KCP — Web Design &amp; Development</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="topbar">
-  <a href="index.html" class="brand">
-    Nexora<span>Studio</span>
-  </a>
+  <a href="index.html" class="brand"><span class="brand-main">KCP</span><span class="brand-amp">&amp;</span><span class="brand-light">team</span></a>
 
   <button class="menu-btn" id="menuBtn">☰</button>
 
@@ -34,7 +32,13 @@
     <img src="images/hero.jpg" alt="">
 
     <div class="hero-overlay">
-      <span class="hero-tag">Web design &amp; development</span>
+      <div style="position:relative;display:inline-block">
+        <span class="hero-tag">Web design &amp; development</span>
+        <svg class="scribble" width="64" height="28" viewBox="0 0 64 28" fill="none">
+          <path d="M8 22 C18 18, 24 10, 32 14 S42 18, 48 10" stroke="#1a2a3a" stroke-width="1.5" fill="none" opacity=".25"/>
+          <path d="M46 10 L52 14 M46 10 L50 5" stroke="#1a2a3a" stroke-width="1.5" fill="none" opacity=".25"/>
+        </svg>
+      </div>
       <h1>We design and build websites that actually work.</h1>
       <p class="hero-desc">Strategy, design, and development — delivered as one service by one team. No agencies, no middlemen.</p>
       <div class="hero-actions">
@@ -51,27 +55,6 @@
 
 </section>
 
-<!-- Stats -->
-
-<div class="stats-row section-alt reveal">
-  <div class="stat">
-    <span class="stat-number">50+</span>
-    <span class="stat-label">Projects delivered</span>
-  </div>
-  <div class="stat">
-    <span class="stat-number">8+</span>
-    <span class="stat-label">Years in business</span>
-  </div>
-  <div class="stat">
-    <span class="stat-number">30+</span>
-    <span class="stat-label">Return clients</span>
-  </div>
-  <div class="stat">
-    <span class="stat-number">100%</span>
-    <span class="stat-label">Built in-house</span>
-  </div>
-</div>
-
 <!-- Intro -->
 
 <section class="intro-section reveal">
@@ -85,6 +68,12 @@
 
     <p>
       We are a small, focused team of designers and engineers. We do not use templates. We do not outsource. Every project is built from the ground up, tailored to your goals, your audience, and your content.
+    </p>
+    <p style="margin-top:16px;color:var(--muted);font-size:15px">
+      We stay small by choice. A typical project gets one designer and one developer. That means fewer meetings, fewer handoffs, and more time spent on the work that actually matters.
+    </p>
+    <p style="margin-top:16px;color:var(--muted);font-size:15px">
+      Recent clients include a fintech platform based in Singapore that needed a complete redesign, a UK-based healthcare publisher migrating to a modern stack, and an e-commerce brand in Mumbai launching their first direct-to-consumer site.
     </p>
   </div>
 
@@ -138,9 +127,13 @@
 
     <h2>We have been building for the web since 2018.</h2>
 
-    <p>
-      Our clients range from early-stage startups to established businesses that needed a fresh start online. We start every project by understanding the problem — then we plan, design, build, and iterate until it is right.
-    </p>
+      <p>
+        Every project starts the same way: with a conversation. We learn about your business, your audience, and what you are trying to solve. Then we sketch, build, test, and iterate until the result feels right.
+      </p>
+
+      <p>
+        We do not disappear after launch. Every client gets documentation, a handover call, and ongoing support. A website is not a one-time deliverable — it is a living product that needs attention.
+      </p>
 
     <a href="about.html" class="sketch-btn">Learn more about us</a>
   </div>
@@ -150,6 +143,38 @@
   </div>
 
 </section>
+
+<!-- Stats -->
+
+<div class="stats-row section-alt reveal">
+  <div class="stat">
+    <span class="stat-number">50+</span>
+    <span class="stat-label">Projects delivered <span style="font-size:11px;color:#999;display:block">since 2018</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-number">8+</span>
+    <span class="stat-label">Years in business</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number">30+</span>
+    <span class="stat-label">Return clients <span style="font-size:11px;color:#999;display:block">some since year one</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-number">100%</span>
+    <span class="stat-label">Built in-house</span>
+  </div>
+</div>
+
+<!-- Recognition -->
+
+<div class="recognition-row reveal">
+  <p class="recognition-label">Recognized by</p>
+  <div class="recognition-logos">
+    <span class="recognition-badge">G2 High Performer 2026</span>
+    <span class="recognition-badge">Clutch Top Web Designers</span>
+    <span class="recognition-badge">GoodFirms Rising Star</span>
+  </div>
+</div>
 
 <!-- CTA -->
 
@@ -166,14 +191,34 @@
 </section>
 
 <footer>
-  <div class="footer-inner">
-    <span class="footer-tag">Nexora<span>Studio</span></span>
-    <div class="footer-social">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="footer-tag"><span class="brand-main">KCP</span><span class="brand-amp">&amp;</span><span class="brand-light">team</span></span>
+      <p>Web design and development for people who care about quality. Small team, built from scratch, no templates.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="services.html">Website Design</a>
+      <a href="services.html">UI / UX Design</a>
+      <a href="services.html">Brand Identity</a>
+      <a href="services.html">Digital Content</a>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
       <a href="#">GitHub</a>
       <a href="#">Dribbble</a>
       <a href="#">LinkedIn</a>
+      <a href="contact.html">Contact Us</a>
     </div>
-    <p class="footer-copy">&copy; 2026 Nexora Studio. All rights reserved.</p>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Sitemap</a>
+    </div>
+    <p>&copy; 2026 KCP. All rights reserved. <span class="footer-updated">Last updated <span id="lastUpdated"></span></span></p>
   </div>
 </footer>
 

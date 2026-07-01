@@ -33,6 +33,15 @@ if (contactForm) {
   };
 }
 
+// Last updated date
+
+var updated = document.getElementById("lastUpdated");
+if (updated) {
+  var now = new Date();
+  var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  updated.textContent = months[now.getMonth()] + " " + now.getFullYear();
+}
+
 // Scroll reveal
 
 var revealObserver = new IntersectionObserver(function (entries) {
