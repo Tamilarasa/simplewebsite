@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers - Nexora Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">Nexora<span>Studio</span></a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="careers.html" class="active">Careers</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html" class="nav-btn">Login</a>
+  </nav>
+</header>
+
+<section class="career-hero">
+  <h1>We are hiring — and we are small on purpose.</h1>
+</section>
+
+<section class="career-layout section-alt reveal">
+
+  <div class="career-left">
+    <h2>Open Roles</h2>
+
+    <div class="career-job">
+      <span>01</span>
+      <h3>Frontend Developer Intern</h3>
+      <p>You should be comfortable with HTML, CSS, and JavaScript. You do not need a degree — just a genuine interest in how websites are built and a willingness to learn.</p>
+    </div>
+
+    <div class="career-job">
+      <span>02</span>
+      <h3>Junior UI Designer</h3>
+      <p>You have a good eye for layout, typography, and spacing. You care about the details — and you want to work on real projects, not just mock exercises.</p>
+    </div>
+  </div>
+
+  <form class="career-form" id="applyForm">
+    <h2>Apply Now</h2>
+
+    <div class="form-row">
+      <label>Full Name</label>
+      <input type="text" required placeholder="Enter your name">
+    </div>
+
+    <div class="form-row">
+      <label>Email Address</label>
+      <input type="email" required placeholder="Enter your email">
+    </div>
+
+    <div class="form-row">
+      <label>Position</label>
+      <select required>
+        <option value="">Select position</option>
+        <option>Frontend Developer Intern</option>
+        <option>Junior UI Designer</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label>Upload Resume</label>
+      <input type="file">
+    </div>
+
+    <div class="form-row">
+      <label>Message</label>
+      <textarea rows="5" placeholder="Tell us why you are interested in this role, and what you have been working on recently."></textarea>
+    </div>
+
+    <button type="submit" class="sketch-btn">Submit Application</button>
+    <p class="form-msg" id="applyMsg"></p>
+  </form>
+
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-tag">Nexora<span>Studio</span></span>
+    <div class="footer-social">
+      <a href="#">GitHub</a>
+      <a href="#">Dribbble</a>
+      <a href="#">LinkedIn</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Nexora Studio. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/bg.js"></script>
+</body>
+</html>
